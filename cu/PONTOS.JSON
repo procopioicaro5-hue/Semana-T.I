@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "nome": "Ponto de Entrega Voluntária - Savassi",
+        "endereco": "Praça da Savassi, Savassi, Belo Horizonte - MG",
+        "lat": -19.9415,
+        "lng": -43.9350,
+        "tipos": ["Baterias", "Celulares", "Lâmpadas", "Pilhas"]
+    },
+    {
+        "id": 2,
+        "nome": "Ecoponto Venda Nova",
+        "endereco": "R. Maria Borborema, 80 - Venda Nova, BH - MG",
+        "lat": -19.9880,
+        "lng": -43.9340,
+        "tipos": ["Eletrodomésticos", "Eletrônicos", "Pilhas"]
+    },
+    {
+        "id": 3,
+        "nome": "Ponto Comum BH - Centro",
+        "endereco": "Av. Amazonas, 2245 - Centro, BH - MG",
+        "lat": -19.9180,
+        "lng": -43.9370,
+        "tipos": ["Celulares", "Computadores", "Periféricos"]
+    },
+    {
+        "id": 4,
+        "nome": "Ecocentro Barreiro",
+        "endereco": "R. Padre João, 123 - Barreiro, BH - MG",
+        "lat": -20.0280,
+        "lng": -44.0090,
+        "tipos": ["Todos os tipos", "Eletroeletrônicos grandes"]
+    },
+    {
+        "id": 5,
+        "nome": "Ponto SLBEN - Contagem",
+        "endereco": "Av. João César, 1900 - Contagem, MG",
+        "lat": -19.9310,
+        "lng": -44.0500,
+        "tipos": ["Pilhas", "Baterias", "Lâmpadas"]
+    },
+    {
+        "id": 6,
+        "nome": "Ecoponto Buritis",
+        "endereco": "R. José Rodrigues Pereira, 555 - Buritis, BH - MG",
+        "lat": -19.8780,
+        "lng": -43.9740,
+        "tipos": ["Eletrônicos pequenos", "Pilhas", "Cabos"]
+    }
+]
